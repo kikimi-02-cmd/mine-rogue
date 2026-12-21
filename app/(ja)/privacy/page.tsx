@@ -6,7 +6,7 @@ import { languageAlternates, ogImage } from "@/lib/seo";
 
 const TITLE = "プライバシーポリシー｜Mine Rogue";
 const DESCRIPTION =
-  "Mine Rogue（地雷の盤を潜るローグライク）のプライバシーポリシー。端末の中に残す記録、計測と広告のしくみ、問い合わせの窓口について。";
+  "Mine Rogue（地雷の盤を潜るローグライク）のプライバシーポリシー。端末の中に残す記録、計測のしくみと広告の有無、問い合わせの窓口について。";
 
 const IMAGE = ogImage("ja");
 
@@ -107,21 +107,9 @@ export default function PrivacyPage() {
           </p>
         </Section>
 
-        <Section title="5. 広告（Google AdSense）">
+        <Section title="5. 広告">
           <p>
-            本サービスは、Google AdSense による広告を表示しています。Google などの配信事業者は cookie を使い、このサイトや他のサイトへの過去のアクセスにもとづいて広告を出すことがあります。
-          </p>
-          <p>
-            個人に合わせた広告は
-            <a
-              href="https://adssettings.google.com/?hl=ja"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-emerald-400 underline"
-            >
-              広告設定
-            </a>
-            で無効にできます。
+            本サービスは広告を表示していません。広告配信のための cookie も使っていません。
           </p>
         </Section>
 

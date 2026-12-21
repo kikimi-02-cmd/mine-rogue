@@ -3,7 +3,6 @@
 import { useState } from "react";
 import type { Skill } from "@/lib/types";
 import CrossPromo from "./CrossPromo";
-import AdBanner from "./AdBanner";
 import { trackEvent } from "@/lib/gtag";
 import { EVENTS, bucketFloor } from "@/lib/events";
 import { formatTime, shareResult, saveResultCard } from "@/lib/share";
@@ -242,7 +241,6 @@ export default function GameOverScreen({
             {t.common.totalPlays(totalPlays)}
           </p>
         )}
-        <AdBanner />
         <CrossPromo />
       </div>
     </div>

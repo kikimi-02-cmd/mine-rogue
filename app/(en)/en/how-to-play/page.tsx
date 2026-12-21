@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import AdBanner from "@/components/AdBanner";
 import Footer from "@/components/Footer";
 import { languageAlternates, ogImage } from "@/lib/seo";
 
@@ -108,8 +107,6 @@ export default function HowToPlayPageEn() {
             </li>
           </ul>
         </section>
-
-        <AdBanner />
 
         <div className="text-center">
           <Link

@@ -8,7 +8,6 @@ import {
   loadSkillCounts,
 } from "@/lib/storage";
 import CrossPromo from "./CrossPromo";
-import AdBanner from "./AdBanner";
 import { useI18n, skillText } from "@/i18n";
 
 interface Props {
@@ -108,9 +107,6 @@ export default function StatsScreen({ onBack }: Props) {
         {t.common.backToTitle}
       </button>
 
-      <div className="mt-4">
-        <AdBanner />
-      </div>
       <CrossPromo />
     </div>
   );

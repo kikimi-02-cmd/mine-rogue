@@ -9,7 +9,7 @@ import { languageAlternates, ogImage } from "@/lib/seo";
 
 const TITLE = "Privacy Policy | Mine Rogue";
 const DESCRIPTION =
-  "Privacy policy for Mine Rogue (a roguelike dive through minefields): the records kept on your device, how analytics and ads work, and how to contact us.";
+  "Privacy policy for Mine Rogue (a roguelike dive through minefields): the records kept on your device, how analytics works, that there are no ads, and how to contact us.";
 
 const IMAGE = ogImage("en");
 
@@ -117,22 +117,9 @@ export default function PrivacyPageEn() {
           </p>
         </Section>
 
-        <Section title="5. Advertising (Google AdSense)">
+        <Section title="5. Advertising">
           <p>
-            The Service shows ads through Google AdSense. Google and other ad vendors use cookies
-            and may show ads based on your past visits to this site and other sites.
-          </p>
-          <p>
-            You can turn off personalized ads in{" "}
-            <a
-              href="https://adssettings.google.com/?hl=en"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-emerald-400 underline"
-            >
-              Ad Settings
-            </a>
-            .
+            The Service does not show ads and does not use cookies for advertising.
           </p>
         </Section>
 

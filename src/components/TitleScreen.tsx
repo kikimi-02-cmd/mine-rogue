@@ -1,7 +1,6 @@
 "use client";
 import type { ReactNode } from "react";
 import Link from "next/link";
-import AdUnit from "@/components/AdUnit";
 import LangToggle from "@/components/LangToggle";
 import type { StreakState } from "@/lib/daily";
 import type { DailyRecord } from "@/lib/storage";
@@ -218,7 +217,6 @@ export default function TitleScreen({
             {t.common.totalPlays(totalPlays)}
           </p>
         )}
-        <AdUnit className="mt-1" />
       </div>
     </div>
   );
